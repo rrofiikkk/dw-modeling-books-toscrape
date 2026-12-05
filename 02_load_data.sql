@@ -1,7 +1,7 @@
 -- =========================================================
 -- 02_load_data.sql
 -- Assignment DW Modeling - books.toscrape.com
--- Dibuat oleh: [Nama kamu]   Tanggal: 5 Desember 2026
+-- Dibuat oleh: Rofik   Tanggal: 5 Desember 2026
 --
 -- Isi file ini: ambil data dari staging.stg_books_raw (hasil import CSV),
 -- bersihin, lalu masukin ke tabel dimensi dan fakta di schema dw.
