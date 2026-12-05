@@ -1,6 +1,6 @@
 /* ============================================================
    Assignment Data Warehouse Modeling - books.toscrape.com
-   Dibuat oleh : [Nama kamu]
+   Dibuat oleh : Rofik
    Tanggal     : 5 Desember 2026
    Isi file    : membuat schema dan tabel star schema
                  (1 fact + 4 dimensi) di database books_dw
