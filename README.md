@@ -3,7 +3,7 @@
 Tugas Data Warehouse Modeling di bootcamp Data Engineering.
 Di sini saya scraping data 1000 buku dari [books.toscrape.com](https://books.toscrape.com/), lalu datanya saya masukkan ke PostgreSQL dalam bentuk **star schema** (1 tabel fakta + 4 tabel dimensi).
 
-Laporan lengkap: [link Google Docs laporan]
+Laporan lengkap: https://docs.google.com/document/d/1XvCFS7PT73jvJbcWXe437VKNPS0V73Kk141iDzuTflE/edit?usp=sharing 
 
 ## Isi repo
 
