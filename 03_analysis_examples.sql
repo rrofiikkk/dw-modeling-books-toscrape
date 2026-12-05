@@ -1,7 +1,7 @@
 -- =========================================================
 -- 03_analysis_examples.sql
 -- Contoh query analisis, buat ngecek data warehouse-nya sudah bisa dipakai
--- Dibuat oleh: [Nama kamu]   Tanggal: 5 Desember 2026
+-- Dibuat oleh: Rofik   Tanggal: 5 Desember 2026
 -- =========================================================
 
 -- 1. Jumlah buku, rata-rata harga, dan total stok per kategori (top 10)
