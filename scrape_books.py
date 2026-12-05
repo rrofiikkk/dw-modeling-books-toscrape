@@ -1,7 +1,7 @@
 """
 scrape_books.py
 Assignment DW Modeling - scraping semua buku di https://books.toscrape.com/
-Dibuat oleh: [Nama kamu]   Tanggal: 5 Desember 2026
+Dibuat oleh: Rofik   Tanggal: 5 Desember 2026
 
 - dari halaman katalog : judul, harga, rating, link detail, gambar
 - dari halaman detail  : UPC, kategori, tipe produk, harga excl/incl tax, pajak,
